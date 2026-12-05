@@ -16,7 +16,7 @@
     "@wordpress/element": "^10.3.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.10",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@wordpress/scripts": "^37.3.0",
