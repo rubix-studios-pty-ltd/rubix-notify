@@ -2,6 +2,30 @@
   "name": "rubix-notify",
   "version": "1.2.2",
   "private": true,
+  "author": "Rubix Studios <hello@rubixstudios.com.au> (https://rubixstudios.com.au)",
+  "homepage": "https://rubixstudios.com.au",
+  "license": "GPL-2.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rubix-studios-pty-ltd/rubix-notify.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rubix-studios-pty-ltd/rubix-notify/issues"
+  },
+  "maintainers": [
+    {
+      "name": "Rubix Studios",
+      "email": "hello@rubixstudios.com.au",
+      "url": "https://rubixstudios.com.au"
+    }
+  ],
+  "keywords": [
+    "wordpress",
+    "plugin",
+    "notifications",
+    "react",
+    "typescript"
+  ],
   "scripts": {
     "start": "wp-scripts start",
     "build": "wp-scripts build",
@@ -11,15 +35,15 @@
     "update": "pnpm update --latest --recursive && pnpm install && pnpm prune && pnpm dedupe"
   },
   "dependencies": {
-    "@wordpress/api-fetch": "^8.3.0",
-    "@wordpress/components": "^45.1.0",
-    "@wordpress/element": "^10.3.0"
+    "@wordpress/api-fetch": "^8.4.1",
+    "@wordpress/components": "^45.2.1",
+    "@wordpress/element": "^10.4.1"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.11",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@wordpress/scripts": "^37.3.0",
+    "@wordpress/scripts": "^38.0.1",
     "copy-webpack-plugin": "^14.0.0",
     "typescript": "^7.0.2"
   }

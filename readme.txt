@@ -1,5 +1,5 @@
 === Rubix Notify ===
-Contributors: rubixvi
+Contributors: rubixvi, rubixstudios
 Tags: ntfy, notifications, notify, login alerts, security
 Requires at least: 6.2
 Tested up to: 7.0
